@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Azka!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@500;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="star-field"></div>
+    <div id="lanterns-container"></div>
+    <div id="garden-glow"></div>
+
+    <div id="app-container">
+        <!-- Initial CTA: The Master Lantern -->
+        <div id="master-lantern-container">
+            <!-- Animated Hijab Girl -->
+            <div class="hijab-girl" aria-hidden="true">
+                <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Body / dress -->
+                    <path class="girl-dress" d="M55 250 Q60 150 100 145 Q140 150 145 250 Z"/>
+                    <!-- Neck -->
+                    <rect x="90" y="120" width="20" height="22" rx="8" fill="#e8b58a"/>
+                    <!-- Hijab back -->
+                    <path class="hijab-back" d="M58 95 Q60 175 100 178 Q140 175 142 95 Z"/>
+                    <!-- Face -->
+                    <ellipse class="girl-face" cx="100" cy="92" rx="34" ry="38"/>
+                    <!-- Hijab front (frames the face) -->
+                    <path class="hijab-front" d="M100 40
+                        Q150 42 152 100
+                        Q152 120 138 130
+                        Q142 96 128 80
+                        Q120 64 100 62
+                        Q80 64 72 80
+                        Q58 96 62 130
+                        Q48 120 48 100
+                        Q50 42 100 40 Z"/>
+                    <!-- Eyes -->
+                    <g class="girl-eyes">
+                        <circle cx="88" cy="90" r="3.4" fill="#3a2a20"/>
+                        <circle cx="112" cy="90" r="3.4" fill="#3a2a20"/>
+                    </g>
+                    <!-- Blush -->
+                    <ellipse cx="80" cy="102" rx="6" ry="3.5" fill="#f5a3a3" opacity="0.6"/>
+                    <ellipse cx="120" cy="102" rx="6" ry="3.5" fill="#f5a3a3" opacity="0.6"/>
+                    <!-- Smile -->
+                    <path d="M90 108 Q100 116 110 108" stroke="#b9786a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <!-- Waving hand -->
+                    <g class="girl-hand">
+                        <ellipse cx="152" cy="150" rx="11" ry="13" fill="#e8b58a"/>
+                    </g>
+                </svg>
+                <div class="speech-bubble">Salam! 🌙</div>
+            </div>
+
+            <div class="master-lantern" onclick="revealCard()">
+                <div class="rose-glow"></div>
+                <div class="rose-bloom">
+                    <span class="rose-petal"></span>
+                    <span class="rose-petal"></span>
+                    <span class="rose-petal"></span>
+                    <span class="rose-petal"></span>
+                    <span class="rose-petal"></span>
+                    <span class="rose-center">🌹</span>
+                </div>
+                <div class="lantern-body">
+                    <span>Tap to Open</span>
+                </div>
+            </div>
+            <p class="hint">Hey Marzook...</p>
+        </div>
+
+        <!-- The Birthday Card (Hidden initially) -->
+        <div id="birthday-card" class="hidden">
+            <div class="card-content">
+                <h2 class="arabic-text">كل عام وأنتِ إلى الله أقرب</h2>
+                <h1>Happy Birthday, <span class="name-highlight">Azka!</span></h1>
+                <p class="blessing-english">May you be closer to Allah with every passing year.</p>
+
+                <div class="divider"></div>
+
+                <p class="personal-message">
+                    On this special day, I pray that Allah fills your life with infinite <b>Barakah</b>,
+                    your heart with eternal <b>Noor</b>, and your path with success and happiness.
+                    Thank you for being such a wonderful sister &mdash; your brother is endlessly proud of you!
+                </p>
+
+                <!-- The Surprise -->
+                <button id="surprise-btn" onclick="triggerSurprise()">🎁 Press Here</button>
+            </div>
+        </div>
+
+        <!-- Surprise Overlay -->
+        <div id="surprise-overlay" class="hidden">
+            <div class="surprise-card">
+                <div class="surprise-cake">
+                    <div class="cake-flame"></div>
+                    <div class="cake-candle"></div>
+                    <div class="cake-top"></div>
+                    <div class="cake-base"></div>
+                </div>
+                <h2 class="surprise-title">Happy Birthday, Azka Sister! 🎂</h2>
+                <p class="surprise-text">
+                    May every dua you whisper today be written in the book of the accepted.
+                    Wishing you a year full of barakah, laughter, and Allah's endless mercy —
+                    you deserve all the joy in both worlds. 💛
+                </p>
+                <button class="surprise-close" onclick="closeSurprise()">Close with a smile</button>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
